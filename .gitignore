@@ -1,0 +1,13 @@
+venv/
+*.pyc
+__pycache__/
+results/
+experiments_out/
+data/
+checkpoints/
+steps/
+steps_*/
+.DS_Store
+.claude/
+CLAUDE.md
+*.pt
