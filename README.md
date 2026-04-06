@@ -189,25 +189,6 @@ Execute argmax_a score(a)
 
 ---
 
-## SLURM (MIT Supercloud)
-
-```bash
-# Data collection
-sbatch dataset_script.sh
-
-# Training (edit paths as needed)
-sbatch --job-name=train_wm \
-       --gres=gpu:volta:1 \
-       --cpus-per-task=10 \
-       --mem=40G \
-       --wrap="module load conda/Python-ML-2025b-pytorch && \
-               python -m experiments.train_world_model \
-                   --data_dir data/gemma3_mixed_shaped \
-                   --embed_dim 1152 \
-                   --checkpoint_dir checkpoints/gemma3_mixed"
-```
-
----
 
 ## Reward Shaping
 
